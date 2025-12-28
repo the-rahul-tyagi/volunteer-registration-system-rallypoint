@@ -1,0 +1,82 @@
+# /backend/node_modules
+# /frontend/node_modules
+# .env
+# .DS_Store  
+# node_modules/
+
+# # Logs
+# logs
+# *.log
+# npm-debug.log*
+# yarn-debug.log*
+# yarn-error.log*
+# pnpm-debug.log*
+# lerna-debug.log*
+
+# node_modules
+# dist
+# dist-ssr
+# *.local
+
+# # Editor directories and files
+# .vscode/*
+# !.vscode/extensions.json
+# .idea
+# .DS_Store
+# *.suo
+# *.ntvs*
+# *.njsproj
+# *.sln
+# *.sw?
+
+
+
+# ===========================
+# GLOBAL & SYSTEM FILES
+# ===========================
+node_modules/
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# ===========================
+# BACKEND (Node/Express/MongoDB)
+# ===========================
+# Dependencies
+backend/node_modules/
+
+# Environment Variables (CRITICAL for DB & Cloudinary keys)
+backend/.env
+backend/.env.*
+
+# Logs
+backend/logs/
+backend/*.log
+backend/npm-debug.log*
+
+# ===========================
+# FRONTEND (React/Vite)
+# ===========================
+# Dependencies
+frontend/node_modules/
+
+# Production Build Output (Created by Vite)
+frontend/dist/
+frontend/build/
+
+# Environment Variables
+frontend/.env
+frontend/.env.local
+
+# Testing Coverage
+frontend/coverage/
+
+# ===========================
+# MISC / LOCAL OVERRIDES
+# ===========================
+*.local
+package-lock.json  # KEEP this line commented out unless you specifically want to ignore lock files (usually you shouldn't).
